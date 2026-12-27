@@ -1,0 +1,14 @@
+id = "quickcapes"
+name = "自定披风"
+version = "1.0.0"
+description = "自定披风（QuickCapes 1.8.9 NCLR 移植）：给玩家穿模组内置的 19 款官方活动披风，右 Alt 打开披风选择界面。"
+authors = ["Aycy", "NCLR port"]
+license = "MIT"
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+wasm_memory_mib = 64
+
+[wasm]
+sha512 = "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
